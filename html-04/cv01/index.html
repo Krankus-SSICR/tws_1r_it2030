@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cv 01 - Seznámení s formuláři</title>
+</head>
+<body>
+    <h1>Přihláška na školní výlet</h1>
+    <p>Vyplň následující formulář:</p>
+    <!-- 
+    značka form - obaluje všechny prvky formuláře
+        atribut action = kam se data odešlou (pokud je prázdný odešle se do stejné stránky)
+        atribut method = způsob odesílání dat
+            get -> data jsou vidět v URL adrese
+            method -> data jsou schovaná a odeslaná na server
+    -->
+    <form action="" method="get">
+        <!-- 
+        label = popisek pole
+            atribut for, který odpovídá atributu id u inputu
+        input = formulářové pole
+            atribut type = určuje typ pole
+            placeholder = šedý text pro informaci
+        -->
+        
+        <p>
+            <label for="jmeno">Jméno: </label>
+            <input type="text" id="jmeno" placeholder="např. Michal">
+        </p>
+        <!-- 
+        atribut type
+            text = jednořádkové textové pole
+            email = prohlížeč zkontroluje, zavináč a doménu
+            number = jen čísla
+            date = datum
+        -->
+        <p>
+            <label for="email">Emailová adresa:</label>
+            <input type="email" id="email" placeholder="např. krankus@stredniskola.com" name="email">
+        </p>
+        <p>
+            <label for="heslo">Heslo</label>
+            <input type="password" id="heslo" name="heslo">
+        </p>
+        <p>
+            <label for="vek">Věk: </label>
+            <input type="number" min="14" max="22" name="vek" id="vek" required>
+        </p>
+        <p>
+            <label for="nar">Datum narození: </label>
+            <input type="date" id="nar" name="datum_narozeni">
+        </p>
+    </form>
+</body>
+</html>
