@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cv 01 - Seznámení s formuláři</title>
 </head>
-<body>
+
+<body style="margin-bottom: 1000px;">
     <h1>Přihláška na školní výlet</h1>
     <p>Vyplň následující formulář:</p>
     <!-- 
@@ -23,34 +25,68 @@
             atribut type = určuje typ pole
             placeholder = šedý text pro informaci
         -->
-        
-        <p>
-            <label for="jmeno">Jméno: </label>
-            <input type="text" id="jmeno" placeholder="např. Michal">
-        </p>
-        <!-- 
+
+        <!--
+        fieldset = vytvoří obdélník pro skupinu formulářových polí
+        legend = přidá text pro popsání fieldsetu
+        -->
+        <fieldset>
+            <legend>Osobní údaje</legend>
+
+
+            <p>
+                <label for="jmeno">Jméno: </label>
+                <input type="text" id="jmeno" placeholder="např. Michal">
+            </p>
+            <!-- 
         atribut type
             text = jednořádkové textové pole
             email = prohlížeč zkontroluje, zavináč a doménu
             number = jen čísla
             date = datum
         -->
-        <p>
-            <label for="email">Emailová adresa:</label>
-            <input type="email" id="email" placeholder="např. krankus@stredniskola.com" name="email">
-        </p>
-        <p>
-            <label for="heslo">Heslo</label>
-            <input type="password" id="heslo" name="heslo">
-        </p>
-        <p>
-            <label for="vek">Věk: </label>
-            <input type="number" min="14" max="22" name="vek" id="vek" required>
-        </p>
-        <p>
-            <label for="nar">Datum narození: </label>
-            <input type="date" id="nar" name="datum_narozeni">
-        </p>
+            <p>
+                <label for="email">Emailová adresa:</label>
+                <input type="email" id="email" placeholder="např. krankus@stredniskola.com" name="email">
+            </p>
+            <p>
+                <label for="heslo">Heslo</label>
+                <input type="password" id="heslo" name="heslo">
+            </p>
+            <p>
+                <label for="vek">Věk: </label>
+                <input type="number" min="14" max="22" name="vek" id="vek" required>
+            </p>
+            <p>
+                <label for="nar">Datum narození: </label>
+                <input type="date" id="nar" name="datum_narozeni">
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Údaje o výletě</legend>
+            <p>Třída *</p>
+            <p>
+                <!--
+                name = otázka, musí být stejná hodnota pro konkrétní vstupy
+                value = odpověď, kterou můžeme následně zpracovat 
+                -->
+                <input type="radio" id="1a" name="trida" value="1a">
+                <label for="1a">1. A</label>
+                <input type="radio" id="1b" name="trida" value="1b" checked>
+                <label for="1b">1. B</label>
+            </p>
+
+            <p>
+                <label for="doprava"></label>
+                <select name="doprava" id="doprava">
+                    <option value="" disabled>--vyber--</option>
+                    <option value="autobus">Autobus</option>
+                    <option value="vlak" selected>Vlak</option>
+                    <option value="vlastni">Vlastní doprava</option>
+                </select>
+            </p>
+        </fieldset>
     </form>
 </body>
+
 </html>
