@@ -76,14 +76,53 @@
                 <label for="1b">1. B</label>
             </p>
 
+            <!--
+            select = výběrové menu, pro výběr právě 1 možnosti
+            option = jednotlivá položka výběrového menu
+                selected = předvybraná možnost
+                disabled = možnost nelze vybrat 
+            -->
             <p>
-                <label for="doprava"></label>
+                <label for="doprava">Doprava: </label>
                 <select name="doprava" id="doprava">
                     <option value="" disabled>--vyber--</option>
                     <option value="autobus">Autobus</option>
                     <option value="vlak" selected>Vlak</option>
                     <option value="vlastni">Vlastní doprava</option>
                 </select>
+            </p>
+
+            <!--
+            checkbox = zaškrtávací tlačítko
+            -->
+            <p>Mám zájem o:</p>
+            <p>
+                <input type="checkbox" id="obed" name="obed" value="ano" checked>
+                <label for="obed">Oběd</label>
+
+                <input type="checkbox" id="muzeum" name="muzeum" value="ano">
+                <label for="muzeum">Muzeum</label>
+
+                <input type="checkbox" id="koupani" name="koupani" value="ano">
+                <label for="koupani">Koupání</label>
+            </p>
+
+            <p>
+                <input type="checkbox" name="souhlas" id="souhlas" value="ano" required>
+                <label for="souhlas">Souhlas s podmínkami výletu.</label>
+            </p>
+
+            <p>
+                <label for="poznamka">Poznámka: </label>
+                <textarea name="poznamka" id="poznamka" rows="5" cols="40"></textarea>
+            </p>
+            <!--
+            submit = odeslání formuláře
+            reset = vymazání zadaných údajů
+            -->
+            <p>
+                <button type="submit">Odeslat přihlášku</button>
+                <input type="reset" value="Vymazat formulář">
             </p>
         </fieldset>
     </form>
